@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "Bookshop.SagaOrchestrator.Presentation.Controllers.OrchestratorController",
+    "Method": "GetSagaStatus",
+    "RelativePath": "api/Orchestrator/saga-status/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bookshop.SagaOrchestrator.Presentation.Controllers.OrchestratorController",
+    "Method": "StartSaga",
+    "RelativePath": "api/Orchestrator/start-saga",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Bookshop.SagaOrchestrator.Presentation.Controllers.SagaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bookshop.Authors", "Bookshop.Authors\Bookshop.Authors.csproj", "{984D8412-7D5E-4466-9CFF-7ED6FF5E8A7B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bookshop.Books", "Bookshop.Books\Bookshop.Books.csproj", "{52CE4EFF-266E-4C2B-9702-84116B360806}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bookshop.SagaOrchestrator", "Booksshop.SagaOrchestrator\Bookshop.SagaOrchestrator.csproj", "{960271AE-8509-4D65-8CD9-43F0864605C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{984D8412-7D5E-4466-9CFF-7ED6FF5E8A7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{984D8412-7D5E-4466-9CFF-7ED6FF5E8A7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{984D8412-7D5E-4466-9CFF-7ED6FF5E8A7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{984D8412-7D5E-4466-9CFF-7ED6FF5E8A7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52CE4EFF-266E-4C2B-9702-84116B360806}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52CE4EFF-266E-4C2B-9702-84116B360806}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52CE4EFF-266E-4C2B-9702-84116B360806}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52CE4EFF-266E-4C2B-9702-84116B360806}.Release|Any CPU.Build.0 = Release|Any CPU
+		{960271AE-8509-4D65-8CD9-43F0864605C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{960271AE-8509-4D65-8CD9-43F0864605C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{960271AE-8509-4D65-8CD9-43F0864605C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{960271AE-8509-4D65-8CD9-43F0864605C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E7D45BA-EDB5-49A6-ADE2-BFBE6223D42B}
+	EndGlobalSection
+EndGlobal
