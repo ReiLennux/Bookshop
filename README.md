@@ -1,4 +1,4 @@
-# 📚 Bookshop — Microservicios con patrón Saga en .NET 8 y Redis
+# Bookshop — Microservicios con patrón Saga en .NET 8 y Redis
 
 <div align="center">
 
@@ -15,7 +15,7 @@
 
 ---
 
-## 📖 Descripción
+## Descripción
 
 Bookshop separa la gestión de autores y libros en dos API independientes, cada una con su propia base de datos, y añade un orquestador que ejecuta la saga de creación de autor + libro. Si el libro no puede crearse o el servicio de libros no responde a tiempo, el orquestador publica un evento de compensación y el servicio de autores elimina el autor recién creado.
 
@@ -23,7 +23,7 @@ El estado de cada saga se guarda en Redis y se consulta por HTTP. La comunicaci�
 
 ---
 
-## ✨ Características destacadas
+## Características destacadas
 
 - **Saga orquestada**: crea autor, crea libro y revierte el autor si el segundo paso falla o expira.
 - **CQRS con MediatR**: comandos, consultas y handlers separados por servicio.
@@ -36,7 +36,7 @@ El estado de cada saga se guarda en Redis y se consulta por HTTP. La comunicaci�
 
 ---
 
-## 🏗️ Arquitectura
+## Arquitectura
 
 ```mermaid
 flowchart LR
@@ -66,7 +66,7 @@ flowchart LR
 
 ---
 
-## 🔄 Flujo de la saga
+## Flujo de la saga
 
 1. El cliente llama a `POST /api/Orchestrator/start-saga` con los datos del autor y del libro.
 2. El orquestador genera un `sagaId`, guarda el estado `Started` en Redis y publica `bookshop.saga.create-author`.
@@ -90,7 +90,7 @@ Los canales usados son:
 
 ---
 
-## 🔌 Endpoints
+## Endpoints
 
 ### Authors — `http://localhost:5273`
 
@@ -156,7 +156,7 @@ Respuesta correcta:
 
 ---
 
-## 🛠️ Tecnologías principales
+## Tecnologías principales
 
 - .NET 8 y ASP.NET Core Web API.
 - MediatR 12.4 (CQRS).
@@ -167,7 +167,7 @@ Respuesta correcta:
 
 ---
 
-## ⚙️ Configuración y ejecución local
+## Configuración y ejecución local
 
 ### 1. Requisitos previos
 
@@ -234,7 +234,7 @@ curl -X POST http://localhost:5119/api/Orchestrator/start-saga \
 
 ---
 
-## 📂 Estructura del proyecto
+## Estructura del proyecto
 
 ```text
 Bookshop/
@@ -269,13 +269,13 @@ Cada servicio separa dominio, aplicación, infraestructura y presentación.
 
 ---
 
-## 🚀 Despliegue
+## Despliegue
 
 El repositorio no incluye workflows de CI/CD ni Dockerfiles. Para desplegar, publica cada proyecto con `dotnet publish` y configura las conexiones de PostgreSQL, SQL Server y Redis como variables de entorno o secretos del entorno destino.
 
 ---
 
-## 📌 Alcance y limitaciones
+## Alcance y limitaciones
 
 - No hay proyectos de pruebas automatizadas.
 - Redis Pub/Sub no garantiza entrega duradera de mensajes; si un suscriptor está caído, el evento se pierde.
